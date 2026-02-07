@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<script type="text/javascript"></script>
+</head>
+<body>
+   <div th:fragment="hero-section" xmlns:th="http://www.thymeleaf.org">
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            
+            <div class="hero-content">
+                <div class="hero-greeting">Hi there, I am</div>
+                
+                <h1 class="hero-title">
+                    <span class="gradient-text">Nikhil Shirale</span>
+                </h1>
+                
+                <h2 class="hero-subtitle">Software Developer & Java Enthusiast</h2>
+                
+                <p class="hero-description">
+                    I build scalable web applications and intuitive user interfaces using Java, Spring Boot, and modern frontend technologies.
+                </p>
+                
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        View My Work <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        Get in Touch
+                    </a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/yourusername" target="_blank" class="social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/yourusername" target="_blank" class="social-link">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:your@email.com" class="social-link">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-image-wrapper">
+                    <img th:src="@{/image/profile.jpeg}" alt="Profile Picture" class="hero-img">
+                </div>
+
+                <div class="hero-stat stat-1">
+                    <div class="stat-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="stat-text">
+                        <span class="stat-label">Developer</span>
+                        <span class="stat-value">Java / Spring</span>
+                    </div>
+                </div>
+
+                <div class="hero-stat stat-2">
+                    <div class="stat-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="stat-text">
+                        <span class="stat-label">Projects</span>
+                        <span class="stat-value">10+ Completed</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+</div>
+
+        </section>
+
+    </div>
+
+</body>
+</html>

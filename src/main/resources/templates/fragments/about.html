@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<script type="text/javascript"></script>
+</head>
+<body>
+
+    <div th:fragment="about-section" xmlns:th="http://www.thymeleaf.org">
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-title-container">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">My introduction</p>
+            </div>
+
+            <div class="about-container">
+                <div class="about-content">
+                    <div class="about-tagline">My Background</div>
+                    <h3 class="about-heading">Developer by profession, Teacher by passion.</h3>
+                    
+                    <p class="about-text">
+                        I am a passionate software developer with a strong foundation in Java and Spring Boot. 
+                        I love building scalable web applications and solving complex problems with code.
+                    </p>
+                    <p class="about-text">
+                        Beyond coding, I enjoy sharing my knowledge through teaching and content creation, 
+                        helping others start their journey in the tech world.
+                    </p>
+                    <p class="about-text">
+                        I am always eager to learn new technologies and stay updated with the latest industry trends.
+                    </p>
+
+                    <div class="skills-label">Skills</div>
+                    <div class="skills-container">
+                        
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fa-brands fa-java"></i>
+                            </div>
+                            <div class="skill-name">Java</div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fa-solid fa-leaf"></i>
+                            </div>
+                            <div class="skill-name">Spring Boot</div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fa-brands fa-js"></i>
+                            </div>
+                            <div class="skill-name">JavaScript</div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fa-brands fa-react"></i>
+                            </div>
+                            <div class="skill-name">React</div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fa-solid fa-database"></i>
+                            </div>
+                            <div class="skill-name">SQL</div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fa-solid fa-server"></i>
+                            </div>
+                            <div class="skill-name">MySQL</div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fa-brands fa-aws"></i>
+                            </div>
+                            <div class="skill-name">AWS</div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fa-solid fa-code-branch"></i>
+                            </div>
+                            <div class="skill-name">Git</div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="about-visual">
+                    <div class="about-image-container">
+                        <div class="about-image-background"></div>
+                        <img th:src="@{/image/profile.jpeg}" alt="About Profile" class="about-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+</body>
+</html>
